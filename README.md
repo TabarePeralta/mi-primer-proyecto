@@ -2,6 +2,6 @@
 
 Proyecto de prueba creado con Claude Code.
 
-## Descripcion
+## Descripción
 
 Este es mi primer repositorio en GitHub.
